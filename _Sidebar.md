@@ -1,1 +1,10 @@
 ## meeting note
+### Semester 1
+
+meeting1 25/9/24
+meeting2 2/10/24
+meeting3 8/10/24
+meeting4 15/10/24
+meeting5 22/10/24
+meeting6 29/10/24
+...
