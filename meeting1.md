@@ -12,4 +12,4 @@ Met with Sofiat for the first time to discuss the details of the project.
 3. You don't have to write formally now, starting in January, but you should always write some ideas or conclusions
 4. Google map is good. You can also look for what you think is better.
 5. Yes
-The next step was to complete the wireframe
+The next step was to complete the wireframe. Gather ideas and suggestions from friends and family on what features they would like to see on this page.
