@@ -7,3 +7,4 @@ A journey starts with having a good plan and that's what my web page is trying t
 Users should be able to select their favourite hotels, tourist attractions, etc. The web will generate a travel flowchart for the user based on this information.
 ## About wiki 
 This wiki will contain all the information related to the project.
+The list of contents and more detailed information can be found in the right sidebar
