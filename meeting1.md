@@ -1,0 +1,1 @@
+Met with Sofiat for the first time to discuss the details of the project. The next step was to complete the wireframe
