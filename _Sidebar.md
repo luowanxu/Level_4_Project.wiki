@@ -6,5 +6,5 @@
 * [meeting3 09/10/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting3)
 * [meeting4 16/10/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting4)
 * meeting5 23/10/24
-* meeting6 30/10/24
+* [meeting6 30/10/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting6)
 * [meeting7 06/11/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting7)
