@@ -8,3 +8,4 @@
 * [meeting5 23/10/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting5)
 * [meeting6 30/10/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting6)
 * [meeting7 06/11/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting7)
+* [meeting8 13/11/24](https://github.com/luowanxu/Level_4_Project/wiki/meeting8)
