@@ -6,3 +6,4 @@
 ## meeting notes
 * The guidance information is not comprehensive enough and needs to be more detailed
 * "Proceed to planing" button can't jump to the next page
+* The location should be able to display corresponding photos
