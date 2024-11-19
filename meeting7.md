@@ -10,4 +10,4 @@
 * Need guidance language or other tutorials to make next steps clear to new users
 * Fix the two bug
 * Search scope changed from within the UK to worldwide
-* Some special places cannot be searched, try to solve it!
+* Some special places(Skye) cannot be searched, try to solve it!
