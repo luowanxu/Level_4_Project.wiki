@@ -1,3 +1,8 @@
+## Design
+### initial design
+
+### final design
+
 ## meeting note
 ### Semester 1
 
